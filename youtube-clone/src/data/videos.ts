@@ -1,0 +1,148 @@
+import type { Video } from "@/components/VideoCard";
+
+export const mockVideos: Video[] = [
+  {
+    id: "1",
+    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    title: "Never Gonna Give You Up - Rick Astley (Official Music Video)",
+    channel: {
+      name: "Rick Astley",
+      avatar: "https://yt3.ggpht.com/ytc/AIdro_n8eoKCQU_TxWGBhF3NFUgqLNsNmJhNaFO-0N_C5Q=s68-c-k-c0x00ffffff-no-rj",
+    },
+    views: "1.5B",
+    timestamp: "14 years ago",
+    duration: "3:33",
+  },
+  {
+    id: "2",
+    thumbnail: "https://i.ytimg.com/vi/jNQXAC9IVRw/maxresdefault.jpg",
+    title: "Me at the zoo",
+    channel: {
+      name: "jawed",
+      avatar: "https://yt3.ggpht.com/ytc/AIdro_n8eoKCQU_TxWGBhF3NFUgqLNsNmJhNaFO-0N_C5Q=s68-c-k-c0x00ffffff-no-rj",
+    },
+    views: "320M",
+    timestamp: "19 years ago",
+    duration: "0:19",
+  },
+  {
+    id: "3",
+    thumbnail: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=640&h=360&fit=crop",
+    title: "How to Build a Successful YouTube Channel in 2024 - Complete Guide",
+    channel: {
+      name: "Creator Academy",
+      avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop",
+    },
+    views: "2.3M",
+    timestamp: "2 weeks ago",
+    duration: "24:15",
+  },
+  {
+    id: "4",
+    thumbnail: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=640&h=360&fit=crop",
+    title: "Learn JavaScript in 1 Hour - Full Beginner Tutorial",
+    channel: {
+      name: "Code With Me",
+      avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+    },
+    views: "5.6M",
+    timestamp: "3 months ago",
+    duration: "1:02:45",
+  },
+  {
+    id: "5",
+    thumbnail: "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=640&h=360&fit=crop",
+    title: "Relaxing Music for Stress Relief - Calm Piano Music",
+    channel: {
+      name: "Peaceful Melodies",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+    },
+    views: "18M",
+    timestamp: "1 year ago",
+    duration: "3:45:00",
+  },
+  {
+    id: "6",
+    thumbnail: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=640&h=360&fit=crop",
+    title: "Gordon Ramsay's Ultimate Cooking Course - Episode 1",
+    channel: {
+      name: "Cooking Masters",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
+    },
+    views: "42M",
+    timestamp: "4 years ago",
+    duration: "45:30",
+  },
+  {
+    id: "7",
+    thumbnail: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=640&h=360&fit=crop",
+    title: "The Future of AI: What You Need to Know in 2024",
+    channel: {
+      name: "Tech Insights",
+      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop",
+    },
+    views: "890K",
+    timestamp: "5 days ago",
+    duration: "18:22",
+  },
+  {
+    id: "8",
+    thumbnail: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=640&h=360&fit=crop",
+    title: "Epic Football Goals Compilation 2024 - Best Moments",
+    channel: {
+      name: "Sports Highlights",
+      avatar: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=100&h=100&fit=crop",
+    },
+    views: "12M",
+    timestamp: "1 week ago",
+    duration: "15:45",
+  },
+  {
+    id: "9",
+    thumbnail: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=640&h=360&fit=crop",
+    title: "4K Drone Footage - Beautiful Mountains and Valleys",
+    channel: {
+      name: "Nature 4K",
+      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop",
+    },
+    views: "7.8M",
+    timestamp: "8 months ago",
+    duration: "1:30:00",
+  },
+  {
+    id: "10",
+    thumbnail: "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=640&h=360&fit=crop",
+    title: "Top 10 Life Hacks You Need to Try Right Now",
+    channel: {
+      name: "Life Tips",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop",
+    },
+    views: "3.2M",
+    timestamp: "2 months ago",
+    duration: "12:08",
+  },
+  {
+    id: "11",
+    thumbnail: "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=640&h=360&fit=crop",
+    title: "Movie Review: The Greatest Films of All Time",
+    channel: {
+      name: "Cinema Critique",
+      avatar: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100&h=100&fit=crop",
+    },
+    views: "1.1M",
+    timestamp: "3 weeks ago",
+    duration: "28:15",
+  },
+  {
+    id: "12",
+    thumbnail: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=640&h=360&fit=crop",
+    title: "30 Minute Full Body Workout - No Equipment Needed",
+    channel: {
+      name: "Fitness Pro",
+      avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
+    },
+    views: "25M",
+    timestamp: "6 months ago",
+    duration: "32:10",
+  },
+];
