@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import {
   Home,
   Flame,
@@ -115,13 +116,13 @@ export function Sidebar({ isExpanded }: SidebarProps) {
 
           {/* You Section */}
           <div>
-            <button
-              type="button"
+            <Link
+              href="/profile"
               className="flex items-center gap-1 px-3 py-2 text-base font-medium hover:bg-[#272727] rounded-lg w-full"
             >
               You
               <ChevronRight className="h-4 w-4" />
-            </button>
+            </Link>
             <div className="space-y-1">
               {youItems.map((item) => (
                 <button

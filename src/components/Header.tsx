@@ -136,20 +136,22 @@ export function Header({ onMenuClick }: HeaderProps) {
           <Tooltip>
             <TooltipTrigger asChild>
               <Button
+                asChild
                 variant="ghost"
                 size="icon"
                 className="rounded-full hover:bg-[#272727]"
               >
-                <Avatar className="h-8 w-8">
-                  <AvatarImage src="" />
-                  <AvatarFallback className="bg-purple-600 text-white text-sm">
-                    U
-                  </AvatarFallback>
-                </Avatar>
+                <Link href="/profile" className="rounded-full">
+                  <Avatar className="h-8 w-8">
+                    <AvatarFallback className="bg-red-600 text-white text-sm">
+                      U
+                    </AvatarFallback>
+                  </Avatar>
+                </Link>
               </Button>
             </TooltipTrigger>
             <TooltipContent>
-              <p>Account</p>
+              <p>View profile</p>
             </TooltipContent>
           </Tooltip>
         </TooltipProvider>
